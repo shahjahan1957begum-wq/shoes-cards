@@ -1,41 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-        shoes cards
-    </title>
-    <link rel="icon" href="./icon.png">
+  <head>
+    <meta charset="UTF-12" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shoes cards</title>
+    <link rel="icon" href="./icon.png" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
-@import url('https://fonts.googleapis.com/css2?family=Borel&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-
+      @import url("https://fonts.googleapis.com/css2?family=Borel&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
     </style>
-
-</head>
-<body>
-    <div class="h-16 w-vh bg-orange-900 flex justify-center items-center text-neutral-50">
-     <h1 class="font-['Montserrat' Serif] text-5xl font-bold">premium shoes</h1>
+  </head>
+  <body class="bg-stone-300">
+    <div
+      class="h-16 w-vh bg-orange-900 flex justify-center items-center text-neutral-50"
+    >
+      <h1 class="font-['Montserrat' Serif] text-5xl font-bold">
+        👣 premium shoes
+      </h1>
     </div>
     <!-- cards -->
-   <div class="flex justify-around mt-10">
-     <!-- card 1 -->
-    <div class="h-[412px] w-[300px] bg-orange-200 rounded-lg">
-        <img src="./shoes1jpg.jpg" class="h-[220px] w-[259px] ml-5 mt-5">
-
+    <div class="flex justify-around mt-10 ">
+      <!-- card 1 -->
+      <div class="cursor-pointer relative h-[430px] w-[350px] bg-[burlywood] rounded-lg">
+        <img src="./shoes1jpg.jpg" class="h-[230px] w-[270px] ml-10 mt-6" />
+        
+          <p
+            class="text-2xl font-bold font-['Montserrat' Serif] text-slate-950 pl-5"
+          >
+            Starlet shoes
+          </p>
+          <p class="pl-5 text-xl">Leather shoes for boys/shawty</p>
+         <div class="flex justify-center gap-3 pt-3 pb-3">
+             <sup class="pl-3 text-2xl">PKR</sup>
+          <b class="font-bold text-2xl">5000/-</b>
+          <del class="font-semibold text-2xl">5500</del>
+         </div>
+          
+          <button
+            class="rounded-md w-[223px] text-center text-2xl p-1 bg-[peru] text-slate-100  border-none absolute left-12"
+          >
+            Add to cart
+          </button>
+        
+      </div>
+      <!-- card 2 -->
+      <div class="cursor-pointer relative h-[430px] w-[350px] bg-[burlywood] rounded-lg">
+        <img
+          src="./stylish-pink-.webp"
+          class="h-[230px] w-[270px] ml-10 mt-6"
+        />
+         <p
+            class="text-2xl font-bold font-['Montserrat' Serif] text-slate-950 pl-5"
+          >
+            Gliter sandle
+          </p>
+          <p class="pl-5 text-xl">Gliter sandle for women</p>
+         <div class="flex justify-center gap-3 pt-3 pb-3">
+             <sup class="pl-3 text-2xl">PKR</sup>
+          <b class="font-bold text-2xl">3000/-</b>
+          <del class="font-semibold text-2xl">4000</del>
+         </div>
+        <button
+          class="rounded-md w-[223px] text-center text-2xl p-1 bg-[peru]  text-slate-100  border-none absolute left-12"
+        >
+          Add to cart
+        </button>
+      </div>
+      <!-- card 3 -->
+      <div class="cursor-pointer relative h-[430px] w-[350px] bg-[burlywood] rounded-lg">
+        <img src="./black-shoe.jpg" class="h-[230px] w-[270px] ml-10 mt-6" />
+         <p
+            class="text-2xl font-bold font-['Montserrat' Serif] text-slate-950 pl-5"
+          >
+           Oxford shoes
+          </p>
+          <p class="pl-5 text-xl">Oxford shoes for men</p>
+         <div class="flex justify-center gap-3 pt-3 pb-3">
+             <sup class="pl-3 text-2xl">PKR</sup>
+          <b class="font-bold text-2xl">4350/-</b>
+          <del class="font-semibold text-2xl">5000</del>
+         </div>
+        <button
+          class="rounded-md w-[223px] text-center text-2xl p-1 bg-[peru] text-slate-100 border-none absolute left-12"
+        >
+          Add to cart
+        </button>
+      </div>
     </div>
-    <!-- card 2 -->
-    <div class="h-[412px] w-[300px] bg-orange-200 rounded-lg">
-        <img src="./stylish-pink-.webp" class="h-[220px] w-[259px] ml-5 mt-5">
-
-    </div>
-    <!-- card 3 -->
-    <div class="h-[412px] w-[300px] bg-orange-200 rounded-lg">
-      <img src="./black-shoe.jpg" class="h-[220px] w-[259px] ml-5 mt-5">
-    </div>
-
-   </div>
-    
-</body>
+  </body>
 </html>
